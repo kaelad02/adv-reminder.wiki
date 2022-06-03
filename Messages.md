@@ -6,7 +6,7 @@ The messages feature allows you to use active effects to include helpful message
 
 You create an message by first defining an active effect. In some cases, this could be an active effect on a feature or spell since it may only apply after using that feature or casting that spell. In other cases, they might always apply so creating them as passive effects directly on the actor would be best.
 
-Once you've created the active effect, you'll want to add an effect with a key that matches when you want the message to appear. You can see a complete list in [Message Flags](message-flags.md). Set the Change Mode of the effect to `Custom`, then put your message in the Effect Value. You can include HTML formatting if you'd like, but I recommend you keep it simple.
+Once you've created the active effect, you'll want to add an effect with a key that matches when you want the message to appear. You can see a complete list in [Message Flags](message-flags). Set the Change Mode of the effect to `Custom`, then put your message in the Effect Value. You can include HTML formatting if you'd like, but I recommend you keep it simple.
 
 ![creating message example](https://github.com/kaelad02/adv-reminder/blob/main/docs/creating-message.png?raw=true)
 
