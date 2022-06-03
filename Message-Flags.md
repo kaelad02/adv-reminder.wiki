@@ -1,5 +1,3 @@
-# Message Flags
-
 Here are the different type of Message flags that Advantage Reminder uses. All of these should be setup in the effects tab with the Change Mode of `Custom` and the Effect Value with the message you want.
 
 Some of the terms used in the keys are further explained in [Terms and Abbreviations](terms)
