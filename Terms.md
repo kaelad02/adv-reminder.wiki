@@ -1,5 +1,3 @@
-# Terms and Abbreviations
-
 There are some common terms used in the flags used by this module. They're derived from the data in the D&D 5E system itself. The following is a list of those terms and where they're found.
 
 ## Action Types
