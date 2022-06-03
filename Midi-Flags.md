@@ -1,8 +1,6 @@
-# Midi Flags
-
 Here are the different types of Midi flags that Advantage Reminder supports. All of these should be setup in the effects tab with the Change Mode of `Custom` and the Effect Value of `1`. They're treated like boolean settings with a `1` enabling it and a `0` disabling it.
 
-Some of the terms used in the keys are further explained in [Terms and Abbreviations](terms.md)
+Some of the terms used in the keys are further explained in [Terms and Abbreviations](terms)
 
 ## Attack Rolls
 
