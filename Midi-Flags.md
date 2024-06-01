@@ -29,6 +29,7 @@ Some of the terms used in the keys are further explained in [Terms and Abbreviat
 | flags.midi-qol.noCritical.mwak/rwak/msak/rsak | Normal hit on attacks with a specific Action Type |
 | flags.midi-qol.grants.critical.all | Critical hit when targeted by any attack |
 | flags.midi-qol.grants.critical.mwak/rwak/msak/rsak | Critical hit when targeted by attacks with a specific Action Type |
+| flags.midi-qol.grants.critical.range | Critical hit when attacker is within a certain range |
 | flags.midi-qol.fail.critical.all | Normal hit when targeted by any attack |
 | flags.midi-qol.fail.critical.mwak/rwak/msak/rsak | Normal hit when targeted by attacks with a specific Action Type |
 
