@@ -51,6 +51,14 @@ Since all skill checks are also ability checks, this list is in addition to the 
 | flags.adv-reminder.message.ability.save.all | Message on all saving throws |
 | flags.adv-reminder.message.ability.save.str/dex/con/int/wis/cha | Message on saving throws with a specific Ability Modifier |
 
+## Concentration Check
+
+Since a Concentration Check is ultimately a Saving throw, this list is in addition to the keys for Saving Throws.
+
+| Attribute Key | Description |
+|----|----|
+| flags.adv-reminder.message.ability.concentration | Message on Concentration Checks |
+
 ## Death Saving Throw
 
 | Attribute Key | Description |
