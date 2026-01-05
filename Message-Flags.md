@@ -248,6 +248,18 @@ flags.adv-reminder.message.skill.all
 | -------------------------------------- | ----------- | ---------------------------------------- |
 | `flags.adv-reminder.message.skill.dec` | Custom      | `Imposter: Advantage to avoid detection` |
 
+# Initiative Rolls
+
+```
+flags.adv-reminder.message.initiative
+```
+
+### Message on Initiative Rolls
+
+| Attribute Key                           | Change Mode | Effect Value                |
+| --------------------------------------- | ----------- | --------------------------- |
+| `flags.adv-reminder.message.initiative` | Custom      | `Disadvantage if surprised` |
+
 # Saving Throws
 
 ```
