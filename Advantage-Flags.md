@@ -277,6 +277,7 @@ flags.midi-qol.advantage.ability.save.all
                                       [ability]
 flags.midi-qol.disadvantage.ability.save.all
                                          [ability]
+flags.adv-reminder.statuses.[status].save.roll.mode
 ```
 
 > <details>
@@ -305,6 +306,12 @@ flags.midi-qol.disadvantage.ability.save.all
 | Attribute Key                                  | Change Mode | Effect Value |
 | ---------------------------------------------- | ----------- | ------------ |
 | `flags.midi-qol.disadvantage.ability.save.dex` | Custom      | `1`          |
+
+### Advantage on Saving throws vs Poisoned
+
+| Attribute Key                                         | Change Mode | Effect Value |
+| ----------------------------------------------------- | ----------- | ------------ |
+| `flags.adv-reminder.statuses.poisoned.save.roll.mode` | Add         | `1`          |
 
 # Death Saving Throw
 
